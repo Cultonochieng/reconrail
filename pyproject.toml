@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reconrail"
+version = "0.2.0"
+description = "Multi-agent cross-border payment settlement and Nostro reconciliation engine instrumented with Sentry Agent Tracing."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "Proprietary-Evaluation" }
+authors = [
+  { name = "Culton Ochieng Okoth", email = "piersonochieng@gmail.com" }
+]
+dependencies = [
+  "sentry-sdk>=2.48.0",
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "httpx>=0.28.0",
+  "openai>=1.60.0",
+  "pydantic>=2.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "pytest-asyncio>=0.25.0",
+  "edge-tts>=7.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
