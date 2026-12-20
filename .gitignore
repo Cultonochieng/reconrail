@@ -1,12 +1,9 @@
-# Python
 .venv/
 __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
 .ruff_cache/
-
-# Local environment and runtime data
 .env
 .env.*
 !.env.example
