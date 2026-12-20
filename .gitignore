@@ -4,21 +4,12 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
+.ruff_cache/
 
-# Node / Web
-web/node_modules/
-web/dist/
-web/.vite/
-*.tsbuildinfo
-
-# Local secrets & runtime artifacts
+# Local environment and runtime data
 .env
-.env.local
+.env.*
+!.env.example
 data/*.sqlite
 data/*.sqlite-journal
 data/sentry_traces.jsonl
-
-# Unpublished article drafts, local studio assets, and UI source kept off public main
-article/
-studio/
-web/
