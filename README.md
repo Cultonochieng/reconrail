@@ -35,9 +35,7 @@ pytest -v
 To run a live benchmark and push traces into a Sentry project:
 
 ```bash
-cp .env.example .env
-# Populate GROQ_API_KEY and SENTRY_DSN locally
-python scripts/push_live_sentry_traces.py
+SENTRY_DSN=... GROQ_API_KEY=... python scripts/push_live_sentry_traces.py
 ```
 
 ## License

@@ -6,7 +6,6 @@ __pycache__/
 .ruff_cache/
 .env
 .env.*
-!.env.example
 data/*.sqlite
 data/*.sqlite-journal
 data/sentry_traces.jsonl
