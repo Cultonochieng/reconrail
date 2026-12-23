@@ -28,6 +28,9 @@ dev = [
   "edge-tts>=7.0.0",
 ]
 
+[tool.setuptools]
+packages = ["backend"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]

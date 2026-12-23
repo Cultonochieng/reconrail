@@ -64,7 +64,7 @@ class LLMCallResult:
 
 class OpenWeightLLMClient:
     """
-    Open-weight LLM caller targeting Groq primary (llama-3.3-70b-versatile / qwen/qwen3-32b)
+    Open-weight LLM caller targeting Groq primary (openai/gpt-oss-120b / openai/gpt-oss-20b)
     with automatic OpenRouter fallback and optional deterministic dry-run mode for CI tests.
     """
 
